@@ -46,8 +46,8 @@ https://wixdaq.github.io/Tokyo-Night-Website/
 - spotify-launcher
 
 **Editors**
-- zed
-- abiword
+- neovim
+- libre office
 
 **Games**
 - prismlauncher
