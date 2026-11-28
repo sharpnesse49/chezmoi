@@ -14,6 +14,7 @@ github-cli
 grub
 grub-btrfs
 kitty
+libreoffice-fresh-fr
 linux
 linux-firmware
 mpv
