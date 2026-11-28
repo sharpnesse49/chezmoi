@@ -15,16 +15,6 @@ My dotfiles for [plasma](https://kde.org/fr/plasma-desktop/) on [arch linux](htt
 - Tokyo night:
 https://wixdaq.github.io/Tokyo-Night-Website/
 
-## Terminal stack
-**Stack**
-- fish
-- fisher (plugins manager)
-
-**Plugins**
-- hydro
-- fzf
-- zoxide
-
 ## Binaries list
 **Dev**
 - git
@@ -42,11 +32,11 @@ https://wixdaq.github.io/Tokyo-Night-Website/
 - grub
 - grub btrfs
 - snapper
-- yay (via aur)
 - bluez-utils
 - networkmanager
 - power-profiles-daemon
 - ufw
+- fish
 
 ## App list
 
