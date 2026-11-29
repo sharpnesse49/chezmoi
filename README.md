@@ -43,7 +43,7 @@ https://wixdaq.github.io/Tokyo-Night-Website/
 **Internet**
 - firefox
 - discord
-- spotify-launcher
+- spotify launcher
 
 **Editors**
 - neovim
