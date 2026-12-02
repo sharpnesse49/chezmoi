@@ -1,9 +1,5 @@
 -- Theme options
-require("tokyonight").setup({
-	transparent = true,
-})
-
-vim.cmd[[colorscheme tokyonight]]
+vim.cmd[[colorscheme sorbet]]
 
 -- Vim options
 vim.opt.cursorline = true
